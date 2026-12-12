@@ -1,0 +1,28 @@
+name: synthetic-fraud
+data:
+  id_column: row_id
+  target_column: label
+  time_column: event_time
+task:
+  type: binary
+  positive_class: 1
+metric:
+  primary: pr_auc
+  also_report:
+  - roc_auc
+  - recall_at_fpr@0.01
+holdout:
+  method: last_days
+  last_days: 7
+  fraction: 0.2
+limits:
+  max_rounds: 6
+  code_lines: 400
+  scored_per_round: 1
+  ensembles: false
+checks:
+  rerun: exact
+  id_and_order_invariance: reject
+adversarial_auditor:
+  auditor_jobs: true
+  fraudster_jobs: true

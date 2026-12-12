@@ -1,0 +1,14 @@
+# The libraries the kit uses, with the oldest version it was written for. Newer versions are fine.
+# The kit installs nothing by itself. You install these once into one Python environment:
+#   python -m pip install -r requirements.txt
+# and  bash arena.sh doctor  checks the result.
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+xgboost>=2.0
+pyyaml>=5.4
+joblib>=1.2
+pyarrow>=12
+# Kaggle competitions only (the kaggle command needs 'six' but does not always install it):
+kaggle>=1.6
+six

@@ -1,0 +1,24 @@
+{
+  "name": "synthetic-fraud",
+  "slug": "synthetic-fraud",
+  "local": true,
+  "synthetic": true,
+  "adapter": null,
+  "notebook_output": null,
+  "notebook_columns": null,
+  "models": [],
+  "header": "row_id,label",
+  "max_submissions": 0,
+  "per_day": 0,
+  "train_required": [
+    "row_id",
+    "label"
+  ],
+  "test_required": [
+    "row_id"
+  ],
+  "metric": "pr_auc",
+  "holdout": "chronological last 7 days",
+  "max_rounds": 6,
+  "domain_stress_tests": true
+}

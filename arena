@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+for py in python3 python; do
+  if command -v "$py" >/dev/null 2>&1 && "$py" -c 'import sys; sys.exit(sys.version_info < (3,10))' 2>/dev/null; then
+    exec "$py" "$HERE/arena_cli.py" "$@"
+  fi
+done
+printf '%s\n' 'FAIL Python 3.10+ is required to bootstrap Arena. Install Python from your OS/provider; no system changes attempted.' >&2
+exit 1

@@ -1,0 +1,48 @@
+{
+  "name": "watson",
+  "slug": "contradictory-my-dear-watson",
+  "adapter": "contradictory-my-dear-watson_adapter.py",
+  "notebook_output": null,
+  "notebook_columns": null,
+  "models": [
+    [
+      "encoder",
+      "mdeberta-v3-base",
+      "microsoft/mdeberta-v3-base"
+    ],
+    [
+      "encoder",
+      "xlm-roberta-large",
+      "FacebookAI/xlm-roberta-large"
+    ],
+    [
+      "small_llm",
+      "Qwen3-0.6B-Base",
+      "Qwen/Qwen3-0.6B-Base"
+    ],
+    [
+      "small_llm",
+      "Qwen3-1.7B-Base",
+      "Qwen/Qwen3-1.7B-Base"
+    ]
+  ],
+  "header": "id,prediction",
+  "max_submissions": 8,
+  "per_day": 3,
+  "train_required": [
+    "id",
+    "premise",
+    "hypothesis",
+    "label"
+  ],
+  "test_required": [
+    "id",
+    "premise",
+    "hypothesis"
+  ],
+  "local": false,
+  "metric": "accuracy",
+  "holdout": "profile-guided",
+  "max_rounds": 6,
+  "domain_stress_tests": true
+}

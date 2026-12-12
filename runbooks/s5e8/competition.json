@@ -1,0 +1,23 @@
+{
+  "name": "s5e8",
+  "slug": "playground-series-s5e8",
+  "adapter": null,
+  "notebook_output": null,
+  "notebook_columns": null,
+  "models": [],
+  "header": "id,y",
+  "max_submissions": 8,
+  "per_day": 3,
+  "train_required": [
+    "id",
+    "y"
+  ],
+  "test_required": [
+    "id"
+  ],
+  "local": false,
+  "metric": "roc_auc",
+  "holdout": "profile-guided",
+  "max_rounds": 6,
+  "domain_stress_tests": true
+}

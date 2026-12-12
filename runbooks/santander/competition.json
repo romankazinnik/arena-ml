@@ -1,0 +1,23 @@
+{
+  "name": "santander",
+  "slug": "santander-customer-transaction-prediction",
+  "adapter": null,
+  "notebook_output": null,
+  "notebook_columns": null,
+  "models": [],
+  "header": "ID_code,target",
+  "max_submissions": 8,
+  "per_day": 3,
+  "train_required": [
+    "ID_code",
+    "target"
+  ],
+  "test_required": [
+    "ID_code"
+  ],
+  "local": false,
+  "metric": "roc_auc",
+  "holdout": "profile-guided",
+  "max_rounds": 6,
+  "domain_stress_tests": true
+}

@@ -1,0 +1,8 @@
+# Only for text tasks that use a GPU (the rungs 'encoder' and 'small_llm'), on a machine with an NVIDIA GPU.
+# Install PyTorch first, with the command from https://pytorch.org/get-started/locally/ for your CUDA version,
+# then:  python -m pip install -r requirements-gpu.txt
+torch>=2.2
+transformers>=4.51
+# Needed by the tokenizers of some models (DeBERTa-v3 among them):
+sentencepiece
+protobuf
